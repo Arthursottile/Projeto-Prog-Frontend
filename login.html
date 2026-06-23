@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Conecta Bairro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <nav class="navegacao" aria-label="Navegação principal">
+      <a class="marca" href="index.html">Conecta Bairro</a>
+      <ul class="menu">
+        <li><a href="index.html#projeto">Projeto</a></li>
+        <li><a href="index.html#acoes">Ações</a></li>
+        <li><a href="cadastro.html">Cadastro</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="pagina-formulario">
+    <section class="painel-formulario painel-login" aria-labelledby="titulo-login">
+      <div class="texto-formulario">
+        <p class="etiqueta">Área do participante</p>
+        <h1 id="titulo-login">Acesse sua conta</h1>
+        <p>
+          Esta página recebe o usuário após o envio do cadastro e pode ser
+          expandida na próxima etapa do projeto com JavaScript.
+        </p>
+      </div>
+
+      <form class="formulario" action="index.html" method="get">
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+
+        <label for="senha">Senha</label>
+        <input type="password" id="senha" name="senha" placeholder="Digite sua senha" required>
+
+        <button type="submit">Entrar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Projeto acadêmico de Programação Web Front-end.</p>
+    <div class="links-rodape">
+      <a href="index.html">Voltar ao início</a>
+      <a href="cadastro.html">Criar cadastro</a>
+    </div>
+  </footer>
+</body>
+</html>
